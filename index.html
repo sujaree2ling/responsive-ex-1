@@ -1,151 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Browse by Job Categories</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-    
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    
-    <style>
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-        }
-    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Browse Categories</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
 </head>
-<body class="bg-white min-h-screen flex flex-col items-center justify-center p-6 md:p-12 gap-[20px]">
 
-    <div class="text-center mb-12">
-        <h1 class="text-[#0A2540] text-3xl md:text-[40px] font-extrabold leading-tight">
-            Browse by <br class="sm:hidden" />
-            <div><span class="relative inline-block">
-                Job
-                <span class="absolute bottom-1 left-0 w-full h-[6px] bg-[#FF7A45] -z-10 rounded-full"></span>
-            </span> 
-            Categories
-        </div> 
-        </h1>
-    </div>
+<body class="bg-[#f5f5f5] font-sans">
 
-    <div class="phone max-w-[1200px] w-full grid grid-cols-4 gap-5 max-[600px]:flex max-[600px]:flex-col">
-        
-        <div class="bg-white border border-gray-100 rounded-2xl p-8 flex flex-col justify-between h-[250px] transition-all duration-300 hover:shadow-lg">
-            <div>
-                <img src="Group 1478.png" alt="Digital Marketing" class="w-18 h-18 object-contain mb-6"/>
-            </div>
-            <div class="flex flex-col gap-3">       
-                <h3 class="text-[#0A2540] font-bold text-lg mb-1">Digital Marketing</h3>
-            <div class="flex flex-row justify-between items-center text-sm">
-                <p class="text-gray-400 font-medium">143 Jobs Opened</p>
-                <img src="Button.png" alt="arrow" class="w-4 h-4 object-contain"/>
-            </div>
-            </div>
+    <!-- SECTION -->
+    <section class="max-w-5xl mx-auto py-20 px-6">
+
+        <!-- TITLE -->
+        <!-- TITLE -->
+        <div class="flex justify-center mb-14">
+
+            <img src="./images/iconspace_Browse.png" alt="Browse By Job Categories"
+                class="w-[312px] h-[100px] object-contain mx-auto" />
+
         </div>
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-8 flex flex-col justify-between h-[250px] transition-all duration-300 hover:shadow-lg">
-            <div>
-                <img src="iconspace_Pen_25px.png" alt="Art & Design" class="w-18 h-18 object-contain mb-6 bg-[#fff4ed] rounded-[300px]"/>
-            </div>
-            <div class="flex flex-col gap-3">
-                <h3 class="text-[#0A2540] font-bold text-lg mb-1">Art & Design</h3>
-            <div class="flex flex-row justify-between items-center text-sm">
-                <p class="text-gray-400 font-medium">110 Jobs Opened</p>
-                <img src="Button.png" alt="arrow" class="w-4 h-4 object-contain"/>
-            </div>
-        </div>
-        </div>
+        <!-- GRID -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
 
-        <div class="bg-[#F8F9FA] border border-gray-100/50 rounded-2xl p-8 flex flex-col justify-between h-[250px] hover:shadow-xl shadow-gray-200/50">
-        
-                <div class="w-18 h-18 bg-[#FF7A45] rounded-full flex items-center justify-center text-white text-2xl font-bold mb-6 shadow-md shadow-orange-500/20">
-                    $
+            <!-- CARD 1 -->
+            <div
+                class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+
+                <!-- ICON -->
+                <div class="w-14 h-14 rounded-full bg-orange-100 flex items-center justify-center mb-10">
+                    <img src="./images/iconspace_Megaphone.png" alt="Megaphone" class="w-6 h-6 object-contain" />
                 </div>
-                <div class="flex flex-col gap-3">
 
-                <h3 class="text-[#0A2540] font-bold text-lg mb-1">Accounting</h3>
-        
-            <div class="flex flex-row justify-between items-center text-sm">
-                <p class="text-gray-400 font-medium">158 Jobs Opened</p>
-                <img src="Button.png" alt="arrow" class="w-4 h-4 object-contain"/>
-            </div>
+                <!-- CONTENT -->
+                <div class="flex justify-between items-end">
+                    <div>
+
+                        <h2 class="font-bold text-[#132238] mb-2">
+                            Digital Marketing
+                        </h2>
+
+                        <p class="text-gray-500 text-sm">
+                            143 Jobs Opened
+                        </p>
+                    </div>
+
+                    <!-- BUTTON -->
+                    <img src="./images/iconspace_Button.png" alt="Arrow" class="w-5 h-5 object-contain" />
                 </div>
-        </div>
+            </div>
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-8 flex flex-col justify-between h-[250px] transition-all duration-300 hover:shadow-lg">
-            <div>
-                <img src="Group 1494.png" alt="Photography" class="w-18 h-18 object-contain mb-6"/>
-            </div>
-            <div class="flex flex-col gap-3">
-                <h3 class="text-[#0A2540] font-bold text-lg mb-1">Photography</h3>
+            <!-- CARD 2 -->
+            <div
+                class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
 
-            <div class="flex flex-row justify-between items-center text-sm">
-                <p class="text-gray-400 font-medium">95 Jobs Opened</p>
-                <img src="Button.png" alt="arrow" class="w-4 h-4 object-contain"/>
-            </div>
-            </div>
-        </div>
+                <!-- ICON -->
+                <div class="w-14 h-14 rounded-full bg-orange-100 flex items-center justify-center mb-10">
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-8 flex flex-col justify-between h-[250px] transition-all duration-300 hover:shadow-lg">
-            <div>
-                <img src="Group 1493.png" alt="Copy Writing" class="w-18 h-18 object-contain mb-6"/>                
-            </div>
-            <div class="flex flex-col gap-3">
-                <h3 class="text-[#0A2540] font-bold text-lg mb-1">Copy Writing</h3>
+                    <img src="./images/iconspace_Pen.png" alt="Pen" class="w-6 h-6 object-contain" />
+                </div>
 
+                <!-- CONTENT -->
+                <div class="flex justify-between items-end">
+                    <div>
 
-            <div class="flex flex-row justify-between items-center text-sm">
-                <p class="text-gray-400 font-medium">113 Jobs Opened</p>
-                <img src="Button.png" alt="arrow" class="w-4 h-4 object-contain"/>
-            </div>
-            </div>
-        </div>
+                        <h2 class="font-bold text-[#132238] mb-2">
+                            Art & Design
+                        </h2>
+                        <p class="text-gray-500 text-sm">
+                            110 Jobs Opened
+                        </p>
+                    </div>
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-8 flex flex-col justify-between h-[250px] transition-all duration-300 hover:shadow-lg">
-            <div>
-                <img src="Group 1495.png" alt="Music" class="w-18 h-18 object-contain mb-6"/>
+                    <!-- BUTTON -->
+                    <img src="./images/iconspace_Button.png" alt="Arrow" class="w-5 h-5 object-contain" />
+                </div>
             </div>
-            <div class="flex flex-col gap-3">
-                <h3 class="text-[#0A2540] font-bold text-lg mb-1">Music</h3>
 
-            <div class="flex flex-row justify-between items-center text-sm">
-                <p class="text-gray-400 font-medium">55 Jobs Opened</p>
-                <img src="Button.png" alt="arrow" class="w-4 h-4 object-contain"/>
-            </div>
-            </div>
-        </div>
+            <!-- CARD 3 -->
+            <div
+                class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
 
-        <div class="bg-white border border-gray-100 rounded-2xl p-8 flex flex-col justify-between h-[250px] transition-all duration-300 hover:shadow-lg">
-            <div>
-                <img src="Group 1497.png" alt="Human Resources" class="w-18 h-18 object-contain mb-6"/>
-            </div>
-            <div class="flex flex-col gap-3">
-                <h3 class="text-[#0A2540] font-bold text-lg mb-1">Human Resources</h3>
+                <!-- ICON -->
+                <div class="w-14 h-14 rounded-full bg-orange-500 flex items-center justify-center mb-10">
 
+                    <img src="./images/iconspace_dollar-sign.png" alt="Dollar Sign" class="w-6 h-6 object-contain" />
+                </div>
 
-            <div class="flex flex-row justify-between items-center text-sm">
-                <p class="text-gray-400 font-medium">25 Jobs Opened</p>
-                <img src="Button.png" alt="arrow" class="w-4 h-4 object-contain"/>
-            </div>
-            </div>
-        </div>
+                <!-- CONTENT -->
+                <div class="flex justify-between items-end">
+                    <div>
 
-        <div class="bg-[#FF7A45] rounded-2xl p-8 flex flex-col justify-center h-[250px] relative overflow-hidden hover:shadow-xl shadow-orange-500/20 cursor-pointer">
-            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
-            
-            <div class="flex flex-row justify-between items-center w-full z-10">
-                <h3 class="text-white font-bold text-xl leading-snug max-w-[160px]">
+                        <h2 class="font-bold text-[#132238] mb-2">
+                            Accounting
+                        </h2>
+
+                        <p class="text-gray-500 text-sm">
+                            158 Jobs Opened
+                        </p>
+                    </div>
+
+                    <!-- BUTTON -->
+                    <img src="./images/iconspace_Button.png" alt="Arrow" class="w-5 h-5 object-contain" />
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div
+                class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+
+                <!-- ICON -->
+                <div class="w-14 h-14 rounded-full bg-orange-100 flex items-center justify-center mb-10">
+                    <img src="./images/iconspace_Camera .png" alt="Camera" class="w-6 h-6 object-contain" />
+                </div>
+
+                <!-- CONTENT -->
+                <div class="flex justify-between items-end">
+                    <div>
+
+                        <h2 class="font-bold text-[#132238] mb-2">
+                            Photography
+                        </h2>
+
+                        <p class="text-gray-500 text-sm">
+                            95 Jobs Opened
+                        </p>
+                    </div>
+
+                    <!-- BUTTON -->
+                    <img src="./images/iconspace_Button.png" alt="Arrow" class="w-5 h-5 object-contain" />
+                </div>
+            </div>
+
+            <!-- CARD 5 -->
+            <div
+                class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+
+                <!-- ICON -->
+                <div class="w-14 h-14 rounded-full bg-orange-100 flex items-center justify-center mb-10">
+                    <img src="./images/iconspace_Pen.png" alt="Pen" class="w-6 h-6 object-contain" />
+                </div>
+
+                <!-- CONTENT -->
+                <div class="flex justify-between items-end">
+                    <div>
+
+                        <h2 class="font-bold text-[#132238] mb-2">
+                            Copy Writing
+                        </h2>
+
+                        <p class="text-gray-500 text-sm">
+                            113 Jobs Opened
+                        </p>
+                    </div>
+
+                    <!-- BUTTON -->
+                    <img src="./images/iconspace_Button.png" alt="Arrow" class="w-5 h-5 object-contain" />
+                </div>
+            </div>
+
+            <!-- CARD 6 -->
+            <div
+                class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+
+                <!-- ICON -->
+                <div class="w-14 h-14 rounded-full bg-orange-100 flex items-center justify-center mb-10">
+
+                    <img src="./images/iconspace_Headset.png" alt="Headset" class="w-6 h-6 object-contain" />
+                </div>
+
+                <!-- CONTENT -->
+                <div class="flex justify-between items-end">
+                    <div>
+                        <h2 class="font-bold text-[#132238] mb-2">
+                            Music
+                        </h2>
+                        <p class="text-gray-500 text-sm">
+                            55 Jobs Opened
+                        </p>
+                    </div>
+
+                    <!-- BUTTON -->
+                    <img src="./images/iconspace_Button.png" alt="Arrow" class="w-5 h-5 object-contain" />
+                </div>
+            </div>
+
+            <!-- CARD 7 -->
+            <div
+                class="bg-white border border-gray-200 rounded-lg p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+
+                <!-- ICON -->
+                <div class="w-14 h-14 rounded-full bg-orange-100 flex items-center justify-center mb-10">
+                    <img src="./images/iconspace_human-male-child.png" alt="Human" class="w-6 h-6 object-contain" />
+                </div>
+
+                <!-- CONTENT -->
+                <div class="flex justify-between items-end">
+                    <div>
+                        <h2 class="font-bold text-[#132238] mb-2">
+                            Human Resources
+                        </h2>
+                        <p class="text-gray-500 text-sm">
+                            25 Jobs Opened
+                        </p>
+                    </div>
+
+                    <!-- BUTTON -->
+                    <img src="./images/iconspace_Button.png" alt="Arrow" class="w-5 h-5 object-contain" />
+                </div>
+            </div>
+
+            <!-- ORANGE CARD -->
+            <div class="bg-orange-500 rounded-lg p-8 text-white min-h-[220px] bg-cover bg-center flex flex-col justify-center"
+                style="background-image: url('./images/wave.png');">
+
+                <h2 class="text-2xl font-semibold leading-relaxed">
                     Explore <br />
                     30 More <br />
                     Categories
-                </h3>
-                <img src="Button.png" alt="arrow" class="w-5 h-5 object-contain brightness-0 invert"/>
+                </h2>
+                <img src="./images/iconspace_Button.png" alt="Arrow" class="w-6 h-6 mt-6 object-contain" />
             </div>
         </div>
-
-    </div>
+    </section>
 
 </body>
+
 </html>
